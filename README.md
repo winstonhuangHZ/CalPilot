@@ -351,3 +351,14 @@ scripts/build-app.sh      bundle assembly
   other devices.
 - Calendar permission for a rebuilt unsigned bundle depends on the path staying the same;
   moving `CalPilot.app` will prompt again.
+
+
+## Support my work
+
+If you find this project useful, you can support my work with Bitcoin.
+
+![Bitcoin donation QR code](assets/bitcoin-support.png)
+
+Bitcoin address: `bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
+
+[Donate with a Bitcoin wallet](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
